@@ -1,0 +1,12 @@
+type: code
+files:
+  - name: src/Main.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/43418#comment
+status: Unchecked
+feedback:
+  message: Please log in to Hyperskill to check the task
+  time: "Mon, 20 Apr 2026 17:03:38 UTC"
+record: -1
+submission_language: java17
